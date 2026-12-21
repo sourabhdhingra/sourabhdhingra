@@ -11,8 +11,6 @@
 
 - 📫 How to reach me **sourabhdhingra91@gmail.com**
 
-- 📄 Know about my experiences in detail! Check out 👉 [My resume](https://github.com/sourabhdhingra/resume/blob/main/doc.pdf) (Download ⬇️ to interact with links! 😁)
-
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/sourabhdhingra91" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sourabhdhingra91" height="30" width="40" /></a>

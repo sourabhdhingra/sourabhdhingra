@@ -1,23 +1,130 @@
-<h1 align="center">Hi 👋, I'm Sourabh!</h1>
-<h3 align="center">🌟 A passionate and seasoned Senior Software Developer in Test 🌟</h3>
+# Hi, I'm Sourabh 👋
+![Profile Views](https://komarev.com/ghpvc/?username=sourabhdhingra&label=PROFILE+VIEWS&color=0e75b6&style=flat-square)
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sourabhdhingra&label=Profile%20views&color=0e75b6&style=flat" alt="sourabhdhingra" /> </p>
+### Software Engineer | Quality Engineering | Automation | Developer Tooling
 
-<p align="left"> I am a polyglot programmer 🤓 well-versed in developing and designing toolchains 🧰, utilities  🔧, and test frameworks to address test automation 🤖 needs and eliminate manual processes. With a strong emphasis on test automation strategy and robust quality assurance practices, I help implement rigorous quality checks ✅ before code changes are shipped to production 🏭. </p>
+I'm a software engineer with **12+ years of experience** in quality engineering, test automation and building tools and practices that improve software reliability.
 
-<p align="left"> I began my journey 🚶 as a Software Engineer specializing in Java and, along the way, have continuously acquired knowledge of various technological stacks, programming languages, and software architectures. </p>
+My engineering journey spans software development, automation architecture, backend and API validation, mobile testing infrastructure, and engineering practices that help teams build and deliver dependable software.
 
-<p align="left">I am always learning and striving for personal and professional growth 📈. My passion for technology drives me to improve my skills and stay updated with industry trends continuously. I enjoy taking on new challenges and finding innovative solutions to complex problems. By embracing a mindset of continuous improvement 🔄, I aim to contribute to the success of my team and the projects I work on, ensuring the delivery of high-quality software that meets and exceeds expectations.</p>
+I'm interested in the broader craft of software engineering: understanding systems, solving problems, improving developer workflows and exploring emerging technologies.
 
-- 📫 How to reach me **sourabhdhingra91@gmail.com**
+**[🌐 Personal Website](https://sourabhdhingra.github.io)** · **[LinkedIn](https://www.linkedin.com/in/sourabhdhingra91/)**
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/sourabhdhingra91" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sourabhdhingra91" height="30" width="40" /></a>
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.cypress.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/6e46ec1fc23b60c8fd0d2f2ff46db82e16dbd75f/icons/cypress.svg" alt="cypress" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.scala-lang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scala/scala-original.svg" alt="scala" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> </p>
+## Engineering Interests
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=sourabhdhingra&show_icons=true&locale=en&layout=compact" alt="sourabhdhingra" /></p>
+| Area | Focus |
+|---|---|
+| **Software Engineering** | Programming, API design, software architecture and maintainable systems |
+| **Quality Engineering** | Quality strategy, test automation, validation, reliability and engineering guardrails |
+| **Developer Tooling** | Automation frameworks, testing infrastructure, CI/CD and developer productivity |
+| **AI & Emerging Technologies** | Machine Learning, Generative AI, prompt engineering, RAG and agentic systems |
 
+## Engineering Recipes
+
+A collection of engineering approaches, patterns and practices I've applied across automation, framework development and software delivery.
+
+### 🌐 Web Automation Recipes
+
+`Selenium` · `Playwright` · `Cypress` · `Robot Framework`
+
+- Cross-browser automation using Java, Python, TypeScript and JavaScript.
+- Page Object Model and reusable interaction abstractions.
+- Modular test organisation, maintainable selectors and synchronisation strategies.
+- UI regression, smoke and end-to-end validation.
+
+### 🔌 API & Backend Testing Recipes
+
+`REST Assured` · `Retrofit` · `Python` · `JavaScript` · `TypeScript`
+
+- Typed API clients, POJO-based request and response models.
+- Contract, schema, integration and negative-scenario validation.
+- Reusable assertions, test-data factories and service-level abstractions.
+- Database-backed verification and end-to-end workflow validation.
+
+### 📱 Mobile Automation Recipes
+
+`Appium` · `Java` · `Device Infrastructure`
+
+- Native mobile automation across Android and iOS.
+- Reusable mobile interaction and validation layers.
+- In-house device-farm implementation and device execution infrastructure.
+- Scalable test execution across devices and configurations.
+
+### 🧩 Framework Design Recipes
+
+`SOLID` · `Design Patterns` · `Dependency Injection` · `DAO` · `POJO` · `Gradle`
+
+- Separation of concerns and reusable engineering abstractions.
+- Dependency injection and maintainable component composition.
+- Data-access abstraction using DAO patterns.
+- Multi-module project architecture: `Core` · `API` · `Web` · `Mobile`.
+- Reusable clients, utilities, models and test infrastructure.
+
+### ⚙️ CI/CD & Engineering Guardrails
+
+`GitHub Actions` · `Jenkins` · `Azure Pipelines` · `Slack` · `Microsoft Teams`
+
+- Pipeline-integrated quality checks and engineering guardrails.
+- Trigger-based smoke and regression execution.
+- Automated test reporting and execution notifications through communication channels.
+- Continuous feedback to support dependable software delivery.
+
+---
+
+## Selected Projects
+
+### 📘 Technical Writing & Engineering
+
+**TypeScript: From First Principles to Practical Engineering**
+
+A comprehensive technical book exploring TypeScript foundations, advanced language concepts and practical engineering, supported by hands-on labs and solutions.
+
+[**Read the book**](https://sourabhdhingra.github.io/typescript-engineering-book/)
+
+### 🧪 Automation Frameworks & Tooling
+
+- [**TypeScript API Testing Framework**](https://github.com/sourabhdhingra/typescript-api-testing-framework) — typed API clients, Zod validation, MSW mocking, reusable assertions and test-data factories.
+- [**Cypress UI Automation**](https://github.com/sourabhdhingra/cypress-ui-automation) — browser-based UI automation.
+- [**JavaScript REST API Test Automation**](https://github.com/sourabhdhingra/js-rest-api-test-automation) — API automation using JavaScript.
+
+### 📊 Machine Learning & Data Projects
+
+Exploring predictive modelling, applied machine learning and data-driven decision systems.
+
+- [**Advanced House Price Prediction**](https://github.com/sourabhdhingra/advanced-house-price-prediction)
+- [**Salary Prediction Engine**](https://github.com/sourabhdhingra/salary-prediction-engine)
+- [**Investment Strategy Decisioning**](https://github.com/sourabhdhingra/Investment-Strategy-Decisioning)
+- [**Sentiment-Based Product Recommendation System**](https://github.com/sourabhdhingra/sentiment_based_product_recommendation_system)
+
+---
+
+## Technologies & Languages
+
+**Languages:** Java · Python · TypeScript · JavaScript
+
+**Ecosystem:** Gradle · Appium · Selenium · Playwright · Cypress · Robot Framework · REST Assured · Retrofit · GitHub Actions · Jenkins · Azure Pipelines
+
+**Currently Exploring:** Generative AI · Prompt Engineering · Retrieval-Augmented Generation · Agentic Systems
+
+---
+
+## What I Believe In
+
+- Understanding fundamentals before relying on abstractions.
+- Treating quality as an engineering responsibility, not just a testing activity.
+- Building reusable tools and automation that solve real problems.
+- Designing systems for maintainability, reliability and change.
+- Learning continuously through experimentation, implementation and technical writing.
+
+## Connect
+
+- **Website:** [sourabhdhingra.github.io](https://sourabhdhingra.github.io)
+- **LinkedIn:** [linkedin.com/in/sourabhdhingra91](https://www.linkedin.com/in/sourabhdhingra91)
+- **GitHub:** [github.com/sourabhdhingra](https://github.com/sourabhdhingra)
+
+---
+
+*Building, learning and sharing — one engineering problem at a time.*
